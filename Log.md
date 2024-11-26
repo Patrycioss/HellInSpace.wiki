@@ -9,13 +9,7 @@
 I'm going to make a simple bullet hell. I inspected the flame website a little bit so I should be ready to start.
 I started by installing Android Studio as I don't do this kind of development that often I figured it would be nice to use it for this project. I installed the Flutter plugin and saw I needed and sdk so I installed it from the website. I then created a project and tried to install the Flame package. However I got an error about that my Dart sdk was the wrong version and a notification that I could install a newer version of Flutter. After installing this newer version I tried installing the package again and it worked 🥳.
 
-The project started me with a default main.dart file with some standard code that worked in the browser: 
-![[Pasted image 20241121111301.png]]
-I however wanted to use the base example from Flame as a starting point. 
-
-I copied one of the example main files into my main file and got this: 
-![[Pasted image 20241121111613.png]]
-I can place some spinning rectangles by clicking on the screen. Time to adapt this into something I can use.
+The project started me with a default main.dart file with some standard code that worked in the browser. I however wanted to use the base example from Flame as a starting point. I copied one of the example main files into my main file which gave me some spinning rectangles.
 
 I started making a "Player" class to see if I could draw my own thing on the screen and move it. For now I'll stick to the same "RectangleComponent" as  they use. I noticed there's a "KeyboardHandler" that I can mixin with my player. I add my player to the world and it doesn't work 😔. After a bit of reading I see that my game needs to mixin "HasKeyboardHandlerComponents". I however have a world but not a custom game. 
 Adding the game and removing the world since I don't know it's purpose at the moment, my main file looks like this now:
